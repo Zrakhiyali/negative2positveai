@@ -6,7 +6,7 @@ function Histogram() {
 
   return (
     <>
-     <div>Histogram</div>
+     <div>هیستوگرام</div>
     </>
   )
 }

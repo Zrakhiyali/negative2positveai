@@ -6,7 +6,7 @@ function ResultGallery() {
 
   return (
     <>
-     <div>ResultGallery</div>
+     <div>گالری</div>
     </>
   )
 }

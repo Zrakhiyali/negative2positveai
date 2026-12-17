@@ -6,7 +6,7 @@ function ImageComparison() {
 
   return (
     <>
-     <div>ImageComparison</div>
+     <div>فشرده سازی تصویر</div>
     </>
   )
 }

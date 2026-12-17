@@ -7,7 +7,7 @@ import {
   HelpCircle,
   Film
 } from "lucide-react";
-
+import { NavLink } from "react-router-dom";
 function Sidebar() {
   return (
     <aside className="sidebar">
@@ -17,44 +17,48 @@ function Sidebar() {
         <span>FilmRestore</span>
       </div>
 
-      <div className="menu-title">WORKSPACE</div>
+      <div className="menu-title">فضای کاری</div>
 
       <nav>
+        <NavLink to="/" >
         <a className="menu-item active">
           <LayoutDashboard size={19} />
-          Dashboard
-        </a>
-
+          داشبورد
+        </a></NavLink>
+      <NavLink to="" >
         <a className="menu-item">
           <Image size={19} />
-          Image Restoration
-        </a>
-
+        ترمیم تصاویر
+        </a></NavLink>
+      <NavLink to="/history" >
         <a className="menu-item">
           <History size={19} />
-          History
-        </a>
+          تاریخچه
+        </a></NavLink>
       </nav>
-
-      <div className="menu-title">PREFERENCES</div>
+    
+      <div className="menu-title">**تنظیمات**</div>
 
       <nav>
+              <NavLink to="/settings" >
         <a className="menu-item">
           <Settings size={19} />
-          Settings
-        </a>
-
+          تنظیمات
+        </a></NavLink>
+      <NavLink to="" >
         <a className="menu-item">
           <HelpCircle size={19} />
-          Help Center
-        </a>
+        مرکز راهنما
+        </a></NavLink>
       </nav>
 
       <div className="sidebar-footer">
-        <div className="avatar">F</div>
+        <div className="avatar">
+          
+        </div>
         <div>
-          <strong>FilmRestore AI</strong>
-          <small>Image Restoration Studio</small>
+          <strong>فیلم‌ریستور AI</strong>
+          <small>سامانه هوشمند بازسازی و ترمیم تصاویر قدیمی</small>
         </div>
       </div>
 

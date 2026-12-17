@@ -54,8 +54,8 @@ function ImageUploader({ onImageSelect }) {
 
       <div className="section-heading">
         <div>
-          <h3>Upload Film Negative</h3>
-          <p>Choose an image to start restoration.</p>
+<h3>بارگذاری نگاتیو فیلم</h3>
+<p>برای شروع فرایند ترمیم، یک تصویر انتخاب کنید.</p>
         </div>
       </div>
 
@@ -80,16 +80,15 @@ function ImageUploader({ onImageSelect }) {
             <Upload size={30} />
           </div>
 
-          <h3>Drop your image here</h3>
+       <h3>تصویر خود را اینجا رها کنید</h3>
 
-          <p>or click to browse your files</p>
+<p>یا برای انتخاب فایل، کلیک کنید.</p>
 
-          <button className="browse-button">
-            Browse Images
-          </button>
+<button className="browse-button">
+  انتخاب تصویر
+</button>
 
-          <small>Supported formats: JPG, PNG, JPEG</small>
-
+<small>فرمت‌های قابل پشتیبانی: JPG، PNG، JPEG</small>
           <input
             ref={inputRef}
             type="file"
@@ -111,7 +110,7 @@ function ImageUploader({ onImageSelect }) {
 
               <div>
                 <strong>{fileName}</strong>
-                <small>Image uploaded successfully</small>
+                <small>تصویر با موفقیت بارگذاری شد.</small>
               </div>
             </div>
 
@@ -120,7 +119,7 @@ function ImageUploader({ onImageSelect }) {
               onClick={removeImage}
             >
               <X size={18} />
-              Remove
+              حذف 
             </button>
 
           </div>

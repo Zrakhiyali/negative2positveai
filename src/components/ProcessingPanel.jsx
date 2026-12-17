@@ -9,27 +9,27 @@ import {
 const methods = [
   {
     id: "positive",
-    title: "Negative to Positive",
-    description: "Convert film negative into positive image.",
+    title: " تبدیل نگاتیو به پوزیتیو",
+    description: "تبدیل نگاتیو به پوزیتیو تبدیل تصویر نگاتیو فیلم به تصویر مثبت.",
     icon: RefreshCw,
     color: "purple",
-    tag: "Color Inversion"
+    tag: "وارونگی رنگ"
   },
   {
     id: "gaussian",
-    title: "Gaussian Filter",
-    description: "Reduce image noise using Gaussian convolution.",
+    title: "فیلتر گاوسی",
+    description: "کاهش نویز تصویر با استفاده از کانولوشن گاوسی.",
     icon: Droplets,
     color: "blue",
-    tag: "Noise Reduction"
+    tag: "کاهش نویز "
   },
   {
     id: "histogram",
-    title: "Histogram Equalization",
-    description: "Improve image contrast and brightness.",
+    title: "همسان‌سازی هیستوگرام",
+    description: "بهبود کنتراست و روشنایی تصویر.",
     icon: BarChart3,
     color: "orange",
-    tag: "Contrast Enhancement"
+    tag: "بهبود کنتراست"
   }
 ];
 
@@ -44,8 +44,8 @@ function ProcessingPanel({
 
       <div className="section-heading">
         <div>
-          <h3>Image Processing Methods</h3>
-          <p>Select a method to process your image.</p>
+        <h3>روش‌های پردازش تصویر</h3>
+<p>برای پردازش تصویر خود، یکی از روش‌ها را انتخاب کنید.</p>
         </div>
       </div>
 
@@ -78,8 +78,8 @@ function ProcessingPanel({
               <div className="card-footer">
                 <span>
                   {selectedMethod === method.id
-                    ? "Selected"
-                    : "Select Method"}
+                    ? "انتخاب شد!"
+                    : "انتخاب کردن"}
                 </span>
 
                 <Settings2 size={17} />
@@ -97,7 +97,7 @@ function ProcessingPanel({
         disabled={isProcessing}
       >
         <RefreshCw size={18} />
-        {isProcessing ? "Processing..." : "Process Image"}
+        {isProcessing ? "در حال پردازش..." : "پردازش عکس"}
       </button>
 
     </section>
