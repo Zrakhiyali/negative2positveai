@@ -11,7 +11,18 @@ import numpy as np
 import base64
 
 from processor import process_image
+from fastapi.middleware.cors import CORSMiddleware
 
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=[
+        "http://localhost:5173",
+        "https://YOUR-VERCEL-DOMAIN.vercel.app",
+    ],
+    allow_credentials=True,
+    allow_methods=["*"],
+    allow_headers=["*"],
+)
 
 # ============================================================
 # 1. CREATE FASTAPI APP
